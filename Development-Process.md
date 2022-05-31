@@ -1,1 +1,24 @@
 ![process](https://user-images.githubusercontent.com/12231216/171231273-70156a48-a186-4ae7-bc5a-cf098f632f5e.png)
+
+
+## Branching
+
+Branches are made from the **main** branch, and they should be named with the [snake case](https://en.wikipedia.org/wiki/Snake_case) version of the GitHub issue they are related to. Using the following format:
+
+"**#{issue number}-**{issue title}"
+
+**Example** "**#1-**_setup-react-project_"
+
+## Commit Messages
+
+Commit messages should be prefixed with the GitHub issue they correspond to:
+
+"**#{issue number}** - {commit message}"
+
+**Example** "**#1** - _setting up project with vite js_"
+
+## Code Quality
+
+Before commit code, it should have passed eslint and any automated testing tools.
+
+**Make sure you run** `fix` **npm script before committing any code.**
