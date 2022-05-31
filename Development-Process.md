@@ -21,4 +21,4 @@ Commit messages should be prefixed with the GitHub issue they correspond to:
 
 Before commit code, it should have passed eslint and any automated testing tools.
 
-**Make sure you run** `fix` **npm script before committing any code.**
+**Make sure you run** `lint:fix` **npm script before committing any code.**
