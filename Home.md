@@ -14,4 +14,3 @@ The Pomodoro Technique is created by Francesco Cirillo for a more productive way
 4. Start timer and focus on the task for 25 minutes
 5. Take a break for 5 minutes when the alarm ring
 6. Iterate 3-5 until you finish the tasks
-7. Features
