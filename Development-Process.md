@@ -4,7 +4,7 @@
 
 ## Branching
 
-Branches are made from the **main** branch, and they should be named with the [kebab case](https://en.wikipedia.org/wiki/Snake_case) version of the GitHub issue they are related to. Using the following format:
+All enhancement and bug fix branches are made from the **main** branch, and they should be named with the [kebab case](https://en.wikipedia.org/wiki/Snake_case) version of the GitHub issue they are related to. Using the following format:
 
 "**#{issue number}-**{issue title}"
 
