@@ -17,5 +17,6 @@ The Pomodoro Technique is created by Francesco Cirillo for a more productive way
 
 
 ## Roadmap
+This project uses [semantic versioning](https://semver.org) 
 - [version 1.0.0](https://github.com/DuncanSamson/pomodoro-app/projects/2)
 - [version 1.1.0](https://github.com/DuncanSamson/pomodoro-app/projects/3)
