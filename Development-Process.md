@@ -22,3 +22,8 @@ Commit messages should be prefixed with the GitHub issue they correspond to:
 Before commit code, it should have passed eslint and any automated testing tools.
 
 **Make sure you run** `lint:fix` **npm script before committing any code.**
+
+## Testing
+
+![testing-pyramid](https://user-images.githubusercontent.com/12231216/171414964-d43dd8d6-87ae-4691-8288-f5e752f65674.png)
+
