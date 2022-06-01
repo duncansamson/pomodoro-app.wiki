@@ -26,7 +26,7 @@ Commit messages should be prefixed with the GitHub issue they correspond to:
 
 All code should pass the lint and all test scripts.
 
-**Make sure you run** `lint:fix` **npm script before committing any code.**
+**Make sure you run** `lint:fix` **and** `test` **npm scripts before committing any code.**
 
 ## Testing
 
