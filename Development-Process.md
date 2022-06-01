@@ -16,7 +16,7 @@ Commit messages should be prefixed with the GitHub issue they correspond to:
 
 "**#{issue number}** - {commit message}"
 
-**Example** "**#1** - _setting up project with vite js_"
+**Example** "**#1** - _setting up project with create-react-app_"
 
 ## Code Quality
 
